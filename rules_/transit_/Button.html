@@ -1,0 +1,30 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8" />
+	<title></title>
+	<style>
+
+
+		.unregistered {
+			--unregistered: green;
+			background-image: linear-gradient(to right, #fff, var(--unregistered));
+			transition: --unregistered 13s 5s ease-in-out;
+		}
+
+			.unregistered:hover,
+			.unregistered:focus {
+				--unregistered: blue;
+			}
+
+		button {
+			font-size: 3vw;
+		}
+
+	</style>
+
+</head>
+<body>
+	<button class="unregistered">Background Not Registered</button>
+</body>
+</html>

@@ -1,0 +1,17 @@
+border-collapse
+border-spacing
+caption-side
+empty-cells
+table-layout: 
+	fixed
+	|
+	default
+;
+
+
+
+;;;
+vertical-align
+
+
+;;;

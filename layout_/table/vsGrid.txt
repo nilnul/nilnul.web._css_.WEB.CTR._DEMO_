@@ -1,0 +1,5 @@
+in grid layout, the content flows into one cell then the other, 
+and can be wrapped back into a second row;
+
+
+table layout is about how to layout a table.

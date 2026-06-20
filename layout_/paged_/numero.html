@@ -1,0 +1,45 @@
+<html>
+    <head>
+        <style>
+            article {
+                /*counter-reset:pageNumber;*/
+            }
+            article > section {
+                page-break-before:always;
+                /*page:pageNumber;*/
+                counter-increment:pageNumber;
+            }
+
+            @page {
+                /* margin box at top right showing page number */
+                @bottom-right {
+                    content: "Page " counter(pageNumber)
+                    ;
+                }
+                
+            }
+        </style>
+    </head>
+    <body>
+        <article>
+            <h1>
+                a report
+            </h1>
+            <p>
+
+                some introduction/prolog
+            </p>
+            <section>
+                <h1>Introduction</h1>
+                <p>
+                    blar blar about the backdrop of this topic
+                </p>
+                <p>
+                    more paragraphs.
+                </p>
+            </section>
+
+        </article>
+    </body>
+
+</html>

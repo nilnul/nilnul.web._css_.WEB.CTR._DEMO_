@@ -3,6 +3,11 @@
 <h1>
 	Layouts
 </h1>
+<%-- 
+	see:
+		mdn:
+			css layout
+	--%>
 <ol>
 	
 	<li>

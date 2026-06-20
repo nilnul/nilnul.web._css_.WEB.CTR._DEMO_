@@ -1,0 +1,30 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title></title>
+    <style>
+        .container {
+            column-width: 200px;
+            column-gap: 60px;
+            column-rule: 4px dotted rgb(79 185 227);
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container" style="border:1px solid gray;">
+        <style>
+            @scope {
+                :scope {
+                    column-count: 3;
+                }
+            }
+        </style>
+
+        The column-count property takes a number as its value and creates that number of columns. If you add the following CSS to your stylesheet and reload the page, you'll get three columns:
+
+    </div>
+
+</body>
+</html>
